@@ -1,0 +1,34 @@
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# SentinelAI database
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated security reports
+reports/*.md
+
+# Logs
+*.log
+logs/
+
+# Agent state and temporary files
+agent_state.json
+state.json
+
+# VS Code local settings
+.vscode/
